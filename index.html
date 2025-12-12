@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>LeCloudFacile</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <div>
+                <img src="/assets/logo-leCloudFacile.png " alt="LeCloudFacile Logo" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#cours">Cours</a></li>
+                <li><a href="#coachings">Coachings</a></li>
+                <li><a href="#formations">Formations AWS</a></li>
+                <li><a href="#opportunites">Opportunités</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+             <div style="display: flex; align-items: center; gap: 15px;">
+                <div class="user-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+   
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="close-menu" id="closeMenu">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul>
+            <li><a href="#cours" class="mobile-link">Cours</a></li>
+            <li><a href="#coachings" class="mobile-link">Coachings</a></li>
+            <li><a href="#formations" class="mobile-link">Formations AWS</a></li>
+            <li><a href="#opportunites" class="mobile-link">Opportunités</a></li>
+            <li><a href="#blog" class="mobile-link">Blog</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Démarrez votre carrière dans le Cloud</h1>
+            <p>Apprenez les compétences Cloud les plus demandées avec des formations pratiques et des applications reconnues</p>
+            <a href="#cours" class="btn-primary">Voir les cours</a>
+        </div>
+    </section>
+
+    <!-- Section valeur -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Hands-on Labs</h3>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Coachs Certifiés</h3>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Communauté</h3>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Opportunités</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banniére Promo -->
+    <section class="promo-banner container">
+        <h2>Offre spéciale - 30% de réduction sur tous les Cours jusqu'au 31 décembre</h2>
+        <button class="btn-secondary">Profiter de l'offre</button>
+    </section>
+
+    <!-- Section Cours -->
+    <section class="courses" id="cours">
+        <div class="container">
+            <h2 class="section-title">Cours Populaires</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <p class="course-title">Cours e-learning AWS Essentials</p>
+                    <p class="course-price">299€</p>
+                    <ul class="course-points">
+                        <li>Apprendre les bases d'AWS</li>
+                        <li>Apprendre à utiliser les services AWS</li>
+                        <li>Préparation aux certifications AWS</li>
+                    </ul>
+                    <button class="btn-outline">S'inscrire</button>
+                </div>
+                <div class="course-card">
+                    <p class="course-title">Cours AWS Certified Cloud Practitioner</p>
+                    <p class="course-price">249€</p>
+                    <ul class="course-points">
+                        <li>Préparer l'examen AWS Cloud Practitioner</li>
+                        <li>Réviser avec les Quiz & examens pratiques</li>
+                        <li>Maitriser les principaux services AWS</li>
+                    </ul>
+                    <button class="btn-outline">S'inscrire</button>
+                </div>
+                <div class="course-card">
+                    <p class="course-title">Cours e-learning AWS Essentials</p>
+                    <p class="course-price">276€</p>
+                    <ul class="course-points">
+                        <li>Apprendre les bases d'AWS</li>
+                        <li>Apprendre à utiliser les services AWS</li>
+                        <li>Préparation aux certifications AWS</li>
+                    </ul>
+                    <button class="btn-outline">S'inscrire</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Écosystème -->
+    <section class="ecosystem">
+        <div class="container">
+            <h2 class="section-title">Écosystème d'apprentissage</h2>
+            <div class="ecosystem-grid">
+                <div class="ecosystem-card">
+                    <div class="ecosystem-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Cours en ligne</h3>
+                    <p>Formations complètes</p>
+                </div>
+                <div class="ecosystem-card">
+                    <div class="ecosystem-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Vidéos</h3>
+                    <p>Formations complètes</p>
+                </div>
+                <div class="ecosystem-card">
+                    <div class="ecosystem-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Exercices pratiques</h3>
+                    <p>Formations complètes</p>
+                </div>
+                <div class="ecosystem-card">
+                    <div class="ecosystem-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Cours en ligne</h3>
+                    <p>Formations complètes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section  temoignages -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Témoignages</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <img src="/assets/profile-pic.png" alt="Awa Sylla" class="testimonial-avatar">
+                    <p class="testimonial-text">❝ Formation excellente, j'ai obtenu ma certification AWS en 3 mois ❞</p>
+                    <p class="testimonial-name">Awa Sylla</p>
+                </div>
+                <div class="testimonial-card">
+                     <img src="/assets/profile-pic.png" alt="Awa Sylla" class="testimonial-avatar">
+                    <p class="testimonial-text">❝  Les labs pratiques m'ont permis de décrocher un poste de Cloud Engineer ❞</p>
+                    <p class="testimonial-name">Awa Sylla</p>
+                </div>
+                <div class="testimonial-card">
+                    <img src="/assets/profile-pic.png" alt="Awa Sylla" class="testimonial-avatar">
+                    <p class="testimonial-text">❝ Communauté super active et coachs très disponibles ❞</p>
+                    <p class="testimonial-name">Awa Sylla</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section  Evenement-->
+    <section class="events">
+        <div class="container">
+            <h2 class="section-title">Événements & MasterClass</h2>
+            <div class="events-cta">
+                <h2>Participez à nos MasterClass en direct</h2>
+                <p>avec des experts Cloud</p>
+                <div class="events-buttons">
+                    <button class="btn-secondary">Voir tous les événements</button>
+                    <button class="btn-secondary">Contactez-nous</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Liens digitaux</h3>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Contactez-nous</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>contact@lecloudfacile.com</li>
+                        <li>+221 77 678 67 67</li>
+                        <li>Dakar, Sénégal</li>
+                        <li>PA en face Police des parcelles</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Navigation</h3>
+                    <ul>
+                        <li><a href="#">Cours</a></li>
+                        <li><a href="#">Coachings</a></li>
+                        <li><a href="#">Opportunités</a></li>
+                        <li><a href="#">Formations AWS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 LeCloudFacile.com - Tous droits réservés p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
